@@ -1,0 +1,94 @@
+
+@font-face
+  font-family: 'heavy'
+  font-weight: 800
+  font-style: normal
+  src: url('../fonts/ABCMonumentGroteskSemiMono-Heavy-Trial.woff2') format('woff2'), url('../fonts/ABCMonumentGroteskSemiMono-Heavy-Trial.woff') format('woff'), url('../fonts/ABCMonumentGroteskSemiMono-Heavy-Trial.ttf') format('truetype'), url('../fonts/ABCMonumentGroteskSemiMono-Heavy-Trial.otf') format('opentype')
+
+@font-face
+  font-family: 'regular'
+  font-weight: 400
+  font-style: normal
+  src: url('../fonts/EduMonumentGroteskMono-Regular.woff2') format('woff2'), url('../fonts/EduMonumentGroteskMono-Regular.woff') format('woff'), url('../fonts/EduMonumentGroteskMono-Regular.ttf') format('truetype'), url('../fonts/EduMonumentGroteskMono-Regular.otf') format('opentype')
+
+@font-face
+  font-family: 'light'
+  font-weight: 300
+  font-style: normal
+  src: url('../fonts/ABCMonumentGroteskSemiMono-Light-Trial.woff2') format('woff2'), url('../fonts/ABCMonumentGroteskSemiMono-Light-Trial.woff') format('woff'), url('../fonts/ABCMonumentGroteskSemiMono-Light-Trial.ttf') format('truetype'), url('../fonts/ABCMonumentGroteskSemiMono-Light-Trial.otf') format('opentype')
+
+html
+  //letter-spacing: -0.02em
+  font-family: 'regular', sans-serif
+  text-size-adjust: none
+  -webkit-text-size-adjust: none
+  --default-text: #1E1E1E
+  --text-white: #fff
+  --dark-bck: #1E1E1E
+  color: var(--default-text)
+  scroll-behavior: smooth
+  --transition: 0.18s linear
+  --u-ritmo-verticale: 0.523560209424084vw
+  @media(max-width: 640px)
+    --u-ritmo-verticale: 2.133333333333333vw
+
+body
+  background-color: #FFFFFF
+  font-weight: 400
+  position: relative
+main
+  display: flex
+  flex-direction: column
+img, video, picture
+  width: 100%
+  height: 100%
+picture
+  display: flex
+a
+  color: currentColor
+  text-decoration: none
+p
+  margin: 0
+
+.-desk
+  @media(max-width: 640px)
+    display: none !important
+.-mob
+  @media(min-width: 641px)
+    display: none !important
+
+.line-1
+  position: absolute
+  width: 2px
+  background: var(--dark-bck)
+  bottom: 0
+  animation: progress 4s forwards 1s ease-out
+  left: var(--hero-p-l)
+
+.line-2
+  display: none
+  @media(min-width: 641px)
+    display: flex
+    position: absolute
+    width: 2px
+    background: var(--dark-bck)
+    bottom: 0
+    top: 0
+    left: auto
+    right: calc(var(--u-ritmo-verticale) * 66)
+
+.link
+  position: relative
+  &:before
+    position: absolute
+    top: 100%
+    background-color: currentColor
+    content: ""
+    display: inline-block
+    height: 1px
+    margin-right: 10px
+    transition: all .42s cubic-bezier(.25,.8,.25,1)
+    width: 0
+  &:hover:before
+    width: 100%
+

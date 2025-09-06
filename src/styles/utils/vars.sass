@@ -1,0 +1,85 @@
+html
+  --s-8: calc( var(--u-ritmo-verticale) * 1)
+  --s-16: calc( var(--u-ritmo-verticale) * 2)
+  --s-18: calc( var(--u-ritmo-verticale) * 2.5)
+  --s-20: calc( var(--u-ritmo-verticale) * 2.5)
+  --s-24: calc( var(--u-ritmo-verticale) * 3)
+  --s-32: calc( var(--u-ritmo-verticale) * 4)
+  --s-40: calc( var(--u-ritmo-verticale) * 5)
+  --s-48: calc( var(--u-ritmo-verticale) * 6)
+  --s-56: calc( var(--u-ritmo-verticale) * 7)
+  --s-64: calc( var(--u-ritmo-verticale) * 78)
+  --s-80: calc( var(--u-ritmo-verticale) * 10)
+  --s-88: calc( var(--u-ritmo-verticale) * 11)
+  --s-96: calc( var(--u-ritmo-verticale) * 12)
+
+  --hero-p-l: var(--s-32)
+  @media(min-width: 641px)
+    --hero-p-l: calc( var(--u-ritmo-verticale) * 17)
+
+  --accent: #5BFD67
+  --primary: #FFFFFF
+  --secondary-1: #FBF7E7
+  --cream: #F0EBD8
+  --grey: #595959
+  --dark: #000000
+
+  --fw-heavy: 800
+  --fw-regular: 400
+  --fw-light: 300
+
+@mixin f-h1
+  font-size: var(--s-40)
+  line-height: 1
+  @media(min-width: 641px)
+    font-size: var(--s-56)
+
+@mixin f-h2
+  font-size: calc( var(--u-ritmo-verticale) * 3.25)
+  line-height:  var(--s-32)
+  @media(min-width: 641px)
+    font-size: var(--s-56)
+    line-height: var(--s-64)
+
+@mixin f-h3
+  font-size: var(--s-40)
+  line-height:  1
+  @media(min-width: 641px)
+    font-size: var(--s-96)
+
+@mixin f-h4
+  font-size: var(--s-24)
+  line-height:  var(--s-32)
+  @media(min-width: 641px)
+    font-size: var(--s-32)
+    line-height: var(--s-40)
+
+@mixin body-large
+  font-size: var(--s-16)
+  line-height:  var(--s-24)
+  @media(min-width: 641px)
+    font-size: var(--s-32)
+    line-height: var(--s-40)
+
+@mixin body-medium
+  font-size: calc( var(--u-ritmo-verticale) * 1.5)
+  line-height:  var(--s-16)
+  @media(min-width: 641px)
+    font-size: var(--s-24)
+    line-height: var(--s-32)
+
+@mixin body-small
+  font-size: calc( var(--u-ritmo-verticale) * 1.25)
+  line-height:  var(--s-16)
+  @media(min-width: 641px)
+    font-size: calc( var(--u-ritmo-verticale) * 1.5)
+    line-height: var(--s-16)
+
+@mixin links
+  font-size: var(--s-16)
+  line-height:  1
+  @media(min-width: 641px)
+    font-size: calc( var(--u-ritmo-verticale) * 1.25)
+    line-height: var(--s-16)
+
+
